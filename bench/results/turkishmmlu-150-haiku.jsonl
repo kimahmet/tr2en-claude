@@ -1,0 +1,300 @@
+{"id": 0, "arm": "tr", "gold": "E", "cat": "Biology", "correct": true, "chars": 870, "answer": "E", "raw": "E", "input_tokens": 28611, "cost": 0.00069923}
+{"id": 0, "arm": "en", "gold": "E", "cat": "Biology", "correct": false, "chars": 957, "answer": "C", "raw": "C", "input_tokens": 28483, "cost": 0.0006961300000000001}
+{"id": 6, "arm": "tr", "gold": "A", "cat": "Biology", "correct": false, "chars": 387, "answer": "E", "raw": "E", "input_tokens": 28366, "cost": 0.00059523}
+{"id": 6, "arm": "en", "gold": "A", "cat": "Biology", "correct": true, "chars": 352, "answer": "A", "raw": "A", "input_tokens": 28281, "cost": 0.00073873}
+{"id": 12, "arm": "tr", "gold": "E", "cat": "Biology", "correct": true, "chars": 216, "answer": "E", "raw": "E", "input_tokens": 28277, "cost": 0.0006609300000000001}
+{"id": 12, "arm": "en", "gold": "E", "cat": "Biology", "correct": true, "chars": 185, "answer": "E", "raw": "E", "input_tokens": 28237, "cost": 0.00066043}
+{"id": 18, "arm": "tr", "gold": "C", "cat": "Geography", "correct": true, "chars": 282, "answer": "C", "raw": "C", "input_tokens": 28307, "cost": 0.0006434300000000001}
+{"id": 18, "arm": "en", "gold": "C", "cat": "Geography", "correct": true, "chars": 251, "answer": "C", "raw": "C", "input_tokens": 28252, "cost": 0.00082593}
+{"id": 24, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 147, "answer": "E", "raw": "E", "input_tokens": 28256, "cost": 0.0007657300000000001}
+{"id": 24, "arm": "en", "gold": "E", "cat": "Geography", "correct": false, "chars": 166, "answer": "B", "raw": "B", "input_tokens": 28231, "cost": 0.00062673}
+{"id": 30, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 302, "answer": "E", "raw": "E", "input_tokens": 28326, "cost": 0.00058723}
+{"id": 30, "arm": "en", "gold": "E", "cat": "Geography", "correct": false, "chars": 333, "answer": "D", "raw": "**D**", "input_tokens": 28257, "cost": 0.00074193}
+{"id": 36, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 121, "answer": "E", "raw": "E", "input_tokens": 28234, "cost": 0.0006513300000000001}
+{"id": 36, "arm": "en", "gold": "E", "cat": "Geography", "correct": true, "chars": 122, "answer": "E", "raw": "E", "input_tokens": 28221, "cost": 0.0006437300000000001}
+{"id": 42, "arm": "tr", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 896, "answer": "E", "raw": "E", "input_tokens": 28637, "cost": 0.0006494300000000001}
+{"id": 42, "arm": "en", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 982, "answer": "E", "raw": "E", "input_tokens": 28463, "cost": 0.00061463}
+{"id": 48, "arm": "tr", "gold": "C", "cat": "Religion and Ethics", "correct": false, "chars": 1022, "answer": "E", "raw": "E", "input_tokens": 28671, "cost": 0.00065623}
+{"id": 48, "arm": "en", "gold": "C", "cat": "Religion and Ethics", "correct": true, "chars": 953, "answer": "C", "raw": "C", "input_tokens": 28462, "cost": 0.00068793}
+{"id": 54, "arm": "tr", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 515, "answer": "E", "raw": "E", "input_tokens": 28437, "cost": 0.00060943}
+{"id": 54, "arm": "en", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 518, "answer": "E", "raw": "E", "input_tokens": 28327, "cost": 0.0005874300000000001}
+{"id": 60, "arm": "tr", "gold": "A", "cat": "Religion and Ethics", "correct": false, "chars": 246, "answer": "E", "raw": "E", "input_tokens": 28298, "cost": 0.0005816300000000001}
+{"id": 60, "arm": "en", "gold": "A", "cat": "Religion and Ethics", "correct": false, "chars": 253, "answer": "E", "raw": "E", "input_tokens": 28268, "cost": 0.00057563}
+{"id": 66, "arm": "tr", "gold": "B", "cat": "Philosophy", "correct": true, "chars": 962, "answer": "B", "raw": "B", "input_tokens": 28652, "cost": 0.0006524300000000001}
+{"id": 66, "arm": "en", "gold": "B", "cat": "Philosophy", "correct": true, "chars": 950, "answer": "B", "raw": "B", "input_tokens": 28438, "cost": 0.0006096300000000001}
+{"id": 72, "arm": "tr", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 347, "answer": "E", "raw": "E", "input_tokens": 28353, "cost": 0.00059263}
+{"id": 72, "arm": "en", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 368, "answer": "E", "raw": "E", "input_tokens": 28280, "cost": 0.00060053}
+{"id": 78, "arm": "tr", "gold": "C", "cat": "Philosophy", "correct": false, "chars": 895, "answer": "E", "raw": "E", "input_tokens": 28616, "cost": 0.0006452300000000001}
+{"id": 78, "arm": "en", "gold": "C", "cat": "Philosophy", "correct": false, "chars": 836, "answer": "E", "raw": "E", "input_tokens": 28432, "cost": 0.0007479300000000001}
+{"id": 84, "arm": "tr", "gold": "A", "cat": "Philosophy", "correct": true, "chars": 210, "answer": "A", "raw": "A", "input_tokens": 28294, "cost": 0.0006193300000000001}
+{"id": 84, "arm": "en", "gold": "A", "cat": "Philosophy", "correct": false, "chars": 217, "answer": "B", "raw": "B", "input_tokens": 28250, "cost": 0.0005720300000000001}
+{"id": 90, "arm": "tr", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 420, "answer": "E", "raw": "E", "input_tokens": 28394, "cost": 0.0006528300000000001}
+{"id": 90, "arm": "en", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 444, "answer": "E", "raw": "E", "input_tokens": 28335, "cost": 0.0006245300000000001}
+{"id": 96, "arm": "tr", "gold": "A", "cat": "Philosophy", "correct": true, "chars": 586, "answer": "A", "raw": "A", "input_tokens": 28471, "cost": 0.00061623}
+{"id": 96, "arm": "en", "gold": "A", "cat": "Philosophy", "correct": true, "chars": 581, "answer": "A", "raw": "A", "input_tokens": 28334, "cost": 0.0006073300000000001}
+{"id": 102, "arm": "tr", "gold": "D", "cat": "Philosophy", "correct": true, "chars": 281, "answer": "D", "raw": "D", "input_tokens": 28316, "cost": 0.0006252300000000001}
+{"id": 102, "arm": "en", "gold": "D", "cat": "Philosophy", "correct": true, "chars": 269, "answer": "D", "raw": "D", "input_tokens": 28261, "cost": 0.00057423}
+{"id": 108, "arm": "tr", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 846, "answer": "E", "raw": "E", "input_tokens": 28597, "cost": 0.00064143}
+{"id": 108, "arm": "en", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 792, "answer": "E", "raw": "E", "input_tokens": 28408, "cost": 0.00060363}
+{"id": 114, "arm": "tr", "gold": "D", "cat": "Biology", "correct": false, "chars": 382, "answer": "B", "raw": "**B**", "input_tokens": 28364, "cost": 0.0007523300000000001}
+{"id": 114, "arm": "en", "gold": "D", "cat": "Biology", "correct": false, "chars": 452, "answer": "B", "raw": "B", "input_tokens": 28315, "cost": 0.00065503}
+{"id": 120, "arm": "tr", "gold": "C", "cat": "Biology", "correct": false, "chars": 537, "answer": "B", "raw": "B", "input_tokens": 28444, "cost": 0.0008768300000000001}
+{"id": 120, "arm": "en", "gold": "C", "cat": "Biology", "correct": false, "chars": 611, "answer": "E", "raw": "E", "input_tokens": 28392, "cost": 0.00073143}
+{"id": 126, "arm": "tr", "gold": "B", "cat": "Physics", "correct": false, "chars": 488, "answer": "D", "raw": "D", "input_tokens": 28411, "cost": 0.0006042300000000001}
+{"id": 126, "arm": "en", "gold": "B", "cat": "Physics", "correct": true, "chars": 468, "answer": "B", "raw": "B", "input_tokens": 28320, "cost": 0.00061003}
+{"id": 132, "arm": "tr", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 122, "answer": "E", "raw": "E", "input_tokens": 28244, "cost": 0.00057083}
+{"id": 132, "arm": "en", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 121, "answer": "E", "raw": "E", "input_tokens": 28225, "cost": 0.00056703}
+{"id": 138, "arm": "tr", "gold": "D", "cat": "Mathematics", "correct": true, "chars": 401, "answer": "D", "raw": "D", "input_tokens": 28436, "cost": 0.00065773}
+{"id": 138, "arm": "en", "gold": "D", "cat": "Mathematics", "correct": false, "chars": 374, "answer": "E", "raw": "E", "input_tokens": 28396, "cost": 0.00127673}
+{"id": 144, "arm": "tr", "gold": "B", "cat": "Physics", "correct": true, "chars": 286, "answer": "B", "raw": "B", "input_tokens": 28314, "cost": 0.0006323300000000001}
+{"id": 144, "arm": "en", "gold": "B", "cat": "Physics", "correct": true, "chars": 338, "answer": "B", "raw": "**B**", "input_tokens": 28279, "cost": 0.00061983}
+{"id": 150, "arm": "tr", "gold": "A", "cat": "Physics", "correct": true, "chars": 418, "answer": "A", "raw": "A", "input_tokens": 28368, "cost": 0.00081963}
+{"id": 150, "arm": "en", "gold": "A", "cat": "Physics", "correct": true, "chars": 378, "answer": "A", "raw": "A", "input_tokens": 28286, "cost": 0.0006827300000000001}
+{"id": 156, "arm": "tr", "gold": "E", "cat": "Physics", "correct": true, "chars": 306, "answer": "E", "raw": "E", "input_tokens": 28339, "cost": 0.00069783}
+{"id": 156, "arm": "en", "gold": "E", "cat": "Physics", "correct": true, "chars": 347, "answer": "E", "raw": "E", "input_tokens": 28296, "cost": 0.0007162300000000001}
+{"id": 162, "arm": "tr", "gold": "B", "cat": "Physics", "correct": false, "chars": 217, "answer": "D", "raw": "D", "input_tokens": 28289, "cost": 0.0006708300000000001}
+{"id": 162, "arm": "en", "gold": "B", "cat": "Physics", "correct": false, "chars": 220, "answer": "D", "raw": "D", "input_tokens": 28246, "cost": 0.00060223}
+{"id": 168, "arm": "tr", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 651, "answer": "D", "raw": "**D**", "input_tokens": 28516, "cost": 0.00072273}
+{"id": 168, "arm": "en", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 536, "answer": "D", "raw": "**D**", "input_tokens": 28352, "cost": 0.00071593}
+{"id": 174, "arm": "tr", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 341, "answer": "E", "raw": "E", "input_tokens": 28347, "cost": 0.00067593}
+{"id": 174, "arm": "en", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 354, "answer": "E", "raw": "E", "input_tokens": 28284, "cost": 0.0006448300000000001}
+{"id": 180, "arm": "tr", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 273, "answer": "E", "raw": "E", "input_tokens": 28300, "cost": 0.0006275300000000001}
+{"id": 180, "arm": "en", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 306, "answer": "E", "raw": "**E**", "input_tokens": 28269, "cost": 0.0007483300000000001}
+{"id": 186, "arm": "tr", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 320, "answer": "B", "raw": "B", "input_tokens": 28333, "cost": 0.0006436300000000001}
+{"id": 186, "arm": "en", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 322, "answer": "B", "raw": "B", "input_tokens": 28279, "cost": 0.00067033}
+{"id": 192, "arm": "tr", "gold": "E", "cat": "Mathematics", "correct": true, "chars": 246, "answer": "E", "raw": "E", "input_tokens": 28335, "cost": 0.00067103}
+{"id": 192, "arm": "en", "gold": "E", "cat": "Mathematics", "correct": true, "chars": 194, "answer": "E", "raw": "E", "input_tokens": 28278, "cost": 0.00064313}
+{"id": 198, "arm": "tr", "gold": "D", "cat": "Mathematics", "correct": true, "chars": 264, "answer": "D", "raw": "D", "input_tokens": 28365, "cost": 0.00068103}
+{"id": 198, "arm": "en", "gold": "D", "cat": "Mathematics", "correct": true, "chars": 256, "answer": "D", "raw": "D", "input_tokens": 28356, "cost": 0.0006647300000000001}
+{"id": 204, "arm": "tr", "gold": "C", "cat": "History", "correct": false, "chars": 449, "answer": "A", "raw": "A", "input_tokens": 28404, "cost": 0.00073983}
+{"id": 204, "arm": "en", "gold": "C", "cat": "History", "correct": false, "chars": 458, "answer": "A", "raw": "A", "input_tokens": 28313, "cost": 0.0006441300000000001}
+{"id": 210, "arm": "tr", "gold": "C", "cat": "History", "correct": true, "chars": 328, "answer": "C", "raw": "C", "input_tokens": 28336, "cost": 0.00058923}
+{"id": 210, "arm": "en", "gold": "C", "cat": "History", "correct": true, "chars": 305, "answer": "C", "raw": "C", "input_tokens": 28271, "cost": 0.0005762300000000001}
+{"id": 216, "arm": "tr", "gold": "C", "cat": "History", "correct": false, "chars": 369, "answer": "E", "raw": "E", "input_tokens": 28354, "cost": 0.00059283}
+{"id": 216, "arm": "en", "gold": "C", "cat": "History", "correct": true, "chars": 352, "answer": "C", "raw": "C", "input_tokens": 28295, "cost": 0.00061853}
+{"id": 222, "arm": "tr", "gold": "A", "cat": "History", "correct": true, "chars": 177, "answer": "A", "raw": "A", "input_tokens": 28266, "cost": 0.00057523}
+{"id": 222, "arm": "en", "gold": "A", "cat": "History", "correct": true, "chars": 160, "answer": "A", "raw": "A", "input_tokens": 28233, "cost": 0.0005866300000000001}
+{"id": 228, "arm": "tr", "gold": "B", "cat": "Turkish Language and Literature", "correct": false, "chars": 327, "answer": "E", "raw": "E", "input_tokens": 28341, "cost": 0.00059023}
+{"id": 228, "arm": "en", "gold": "B", "cat": "Turkish Language and Literature", "correct": true, "chars": 367, "answer": "B", "raw": "B", "input_tokens": 28291, "cost": 0.00090573}
+{"id": 234, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 221, "answer": "A", "raw": "A", "input_tokens": 28291, "cost": 0.00058023}
+{"id": 234, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 262, "answer": "A", "raw": "A", "input_tokens": 28266, "cost": 0.0006457300000000001}
+{"id": 240, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": false, "chars": 301, "answer": "C", "raw": "C", "input_tokens": 28326, "cost": 0.00058723}
+{"id": 240, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 349, "answer": "A", "raw": "A", "input_tokens": 28284, "cost": 0.0006178300000000001}
+{"id": 246, "arm": "tr", "gold": "C", "cat": "Turkish Language and Literature", "correct": false, "chars": 139, "answer": "A", "raw": "A", "input_tokens": 28244, "cost": 0.00085483}
+{"id": 246, "arm": "en", "gold": "C", "cat": "Turkish Language and Literature", "correct": false, "chars": 117, "answer": "A", "raw": "A", "input_tokens": 28220, "cost": 0.0008175300000000001}
+{"id": 252, "arm": "tr", "gold": "C", "cat": "Biology", "correct": true, "chars": 136, "answer": "C", "raw": "C", "input_tokens": 28242, "cost": 0.0006969300000000001}
+{"id": 252, "arm": "en", "gold": "C", "cat": "Biology", "correct": true, "chars": 143, "answer": "C", "raw": "C", "input_tokens": 28216, "cost": 0.0006402300000000001}
+{"id": 258, "arm": "tr", "gold": "D", "cat": "Biology", "correct": true, "chars": 165, "answer": "D", "raw": "D", "input_tokens": 28261, "cost": 0.00057423}
+{"id": 258, "arm": "en", "gold": "D", "cat": "Biology", "correct": true, "chars": 160, "answer": "D", "raw": "D", "input_tokens": 28238, "cost": 0.00056963}
+{"id": 264, "arm": "tr", "gold": "E", "cat": "Biology", "correct": true, "chars": 332, "answer": "E", "raw": "E", "input_tokens": 28330, "cost": 0.00058803}
+{"id": 264, "arm": "en", "gold": "E", "cat": "Biology", "correct": true, "chars": 327, "answer": "E", "raw": "E", "input_tokens": 28275, "cost": 0.0006850300000000001}
+{"id": 270, "arm": "tr", "gold": "D", "cat": "Biology", "correct": false, "chars": 159, "answer": "C", "raw": "C", "input_tokens": 28250, "cost": 0.0005720300000000001}
+{"id": 270, "arm": "en", "gold": "D", "cat": "Biology", "correct": true, "chars": 165, "answer": "D", "raw": "D", "input_tokens": 28226, "cost": 0.0006007300000000001}
+{"id": 282, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 378, "answer": "E", "raw": "E", "input_tokens": 28357, "cost": 0.00059343}
+{"id": 282, "arm": "en", "gold": "E", "cat": "Geography", "correct": true, "chars": 429, "answer": "E", "raw": "E", "input_tokens": 28291, "cost": 0.00058023}
+{"id": 288, "arm": "tr", "gold": "B", "cat": "Geography", "correct": true, "chars": 171, "answer": "B", "raw": "B", "input_tokens": 28252, "cost": 0.00062943}
+{"id": 288, "arm": "en", "gold": "B", "cat": "Geography", "correct": true, "chars": 129, "answer": "B", "raw": "B", "input_tokens": 28210, "cost": 0.00062153}
+{"id": 294, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 238, "answer": "E", "raw": "E", "input_tokens": 28293, "cost": 0.00066613}
+{"id": 294, "arm": "en", "gold": "E", "cat": "Geography", "correct": true, "chars": 213, "answer": "E", "raw": "E", "input_tokens": 28253, "cost": 0.00062663}
+{"id": 300, "arm": "tr", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 209, "answer": "E", "raw": "E", "input_tokens": 28280, "cost": 0.0006710300000000001}
+{"id": 300, "arm": "en", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 226, "answer": "E", "raw": "E", "input_tokens": 28259, "cost": 0.00065183}
+{"id": 306, "arm": "tr", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 265, "answer": "E", "raw": "E", "input_tokens": 28322, "cost": 0.00058643}
+{"id": 306, "arm": "en", "gold": "E", "cat": "Religion and Ethics", "correct": true, "chars": 338, "answer": "E", "raw": "E", "input_tokens": 28295, "cost": 0.00058103}
+{"id": 312, "arm": "tr", "gold": "C", "cat": "Religion and Ethics", "correct": true, "chars": 794, "answer": "C", "raw": "**C**", "input_tokens": 28593, "cost": 0.0008446300000000001}
+{"id": 312, "arm": "en", "gold": "C", "cat": "Religion and Ethics", "correct": false, "chars": 940, "answer": "D", "raw": "**D**", "input_tokens": 28499, "cost": 0.0007818300000000001}
+{"id": 318, "arm": "tr", "gold": "D", "cat": "Religion and Ethics", "correct": true, "chars": 872, "answer": "D", "raw": "D", "input_tokens": 28619, "cost": 0.00064583}
+{"id": 318, "arm": "en", "gold": "D", "cat": "Religion and Ethics", "correct": true, "chars": 821, "answer": "D", "raw": "D", "input_tokens": 28435, "cost": 0.00065353}
+{"id": 324, "arm": "tr", "gold": "C", "cat": "Philosophy", "correct": true, "chars": 660, "answer": "C", "raw": "C", "input_tokens": 28515, "cost": 0.0006250299999999999}
+{"id": 324, "arm": "en", "gold": "C", "cat": "Philosophy", "correct": true, "chars": 697, "answer": "C", "raw": "C", "input_tokens": 28391, "cost": 0.00060023}
+{"id": 330, "arm": "tr", "gold": "B", "cat": "Philosophy", "correct": true, "chars": 772, "answer": "B", "raw": "B", "input_tokens": 28584, "cost": 0.00071433}
+{"id": 330, "arm": "en", "gold": "B", "cat": "Philosophy", "correct": true, "chars": 793, "answer": "B", "raw": "B", "input_tokens": 28436, "cost": 0.0006907300000000001}
+{"id": 336, "arm": "tr", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 496, "answer": "E", "raw": "E", "input_tokens": 28440, "cost": 0.00069103}
+{"id": 336, "arm": "en", "gold": "E", "cat": "Philosophy", "correct": true, "chars": 582, "answer": "E", "raw": "E", "input_tokens": 28374, "cost": 0.0006748300000000001}
+{"id": 342, "arm": "tr", "gold": "D", "cat": "Philosophy", "correct": true, "chars": 304, "answer": "D", "raw": "D", "input_tokens": 28345, "cost": 0.0007010300000000001}
+{"id": 342, "arm": "en", "gold": "D", "cat": "Philosophy", "correct": true, "chars": 303, "answer": "D", "raw": "D", "input_tokens": 28274, "cost": 0.00070783}
+{"id": 348, "arm": "tr", "gold": "C", "cat": "Philosophy", "correct": true, "chars": 1119, "answer": "C", "raw": "C", "input_tokens": 28713, "cost": 0.0007266300000000001}
+{"id": 348, "arm": "en", "gold": "C", "cat": "Philosophy", "correct": false, "chars": 1103, "answer": "E", "raw": "E", "input_tokens": 28517, "cost": 0.00062543}
+{"id": 354, "arm": "tr", "gold": "B", "cat": "Philosophy", "correct": true, "chars": 685, "answer": "B", "raw": "B", "input_tokens": 28542, "cost": 0.00063043}
+{"id": 354, "arm": "en", "gold": "B", "cat": "Philosophy", "correct": true, "chars": 711, "answer": "B", "raw": "B", "input_tokens": 28398, "cost": 0.00063163}
+{"id": 360, "arm": "tr", "gold": "D", "cat": "Philosophy", "correct": true, "chars": 896, "answer": "D", "raw": "**D**", "input_tokens": 28621, "cost": 0.0007577300000000001}
+{"id": 360, "arm": "en", "gold": "D", "cat": "Philosophy", "correct": true, "chars": 878, "answer": "D", "raw": "D", "input_tokens": 28429, "cost": 0.00070633}
+{"id": 366, "arm": "tr", "gold": "C", "cat": "Philosophy", "correct": true, "chars": 730, "answer": "C", "raw": "C", "input_tokens": 28523, "cost": 0.00062663}
+{"id": 366, "arm": "en", "gold": "C", "cat": "Philosophy", "correct": true, "chars": 781, "answer": "C", "raw": "C", "input_tokens": 28385, "cost": 0.00061553}
+{"id": 372, "arm": "tr", "gold": "B", "cat": "Biology", "correct": false, "chars": 328, "answer": "A", "raw": "A", "input_tokens": 28334, "cost": 0.00069983}
+{"id": 372, "arm": "en", "gold": "B", "cat": "Biology", "correct": true, "chars": 305, "answer": "B", "raw": "B", "input_tokens": 28305, "cost": 0.0007510300000000001}
+{"id": 378, "arm": "tr", "gold": "C", "cat": "Chemistry", "correct": true, "chars": 362, "answer": "C", "raw": "C", "input_tokens": 28379, "cost": 0.00064683}
+{"id": 378, "arm": "en", "gold": "C", "cat": "Chemistry", "correct": true, "chars": 341, "answer": "C", "raw": "C", "input_tokens": 28295, "cost": 0.00063053}
+{"id": 384, "arm": "tr", "gold": "A", "cat": "Mathematics", "correct": true, "chars": 220, "answer": "A", "raw": "**A**", "input_tokens": 28321, "cost": 0.00064223}
+{"id": 384, "arm": "en", "gold": "A", "cat": "Mathematics", "correct": true, "chars": 231, "answer": "A", "raw": "A", "input_tokens": 28309, "cost": 0.0006113300000000001}
+{"id": 390, "arm": "tr", "gold": "E", "cat": "Physics", "correct": true, "chars": 256, "answer": "E", "raw": "E", "input_tokens": 28299, "cost": 0.0006118300000000001}
+{"id": 390, "arm": "en", "gold": "E", "cat": "Physics", "correct": true, "chars": 258, "answer": "E", "raw": "E", "input_tokens": 28275, "cost": 0.0005900300000000001}
+{"id": 396, "arm": "tr", "gold": "C", "cat": "Physics", "correct": true, "chars": 428, "answer": "C", "raw": "C", "input_tokens": 28377, "cost": 0.00065193}
+{"id": 396, "arm": "en", "gold": "C", "cat": "Physics", "correct": true, "chars": 481, "answer": "C", "raw": "C", "input_tokens": 28320, "cost": 0.0006095300000000001}
+{"id": 402, "arm": "tr", "gold": "C", "cat": "Physics", "correct": true, "chars": 201, "answer": "C", "raw": "C", "input_tokens": 28279, "cost": 0.00060833}
+{"id": 402, "arm": "en", "gold": "C", "cat": "Physics", "correct": true, "chars": 222, "answer": "C", "raw": "C", "input_tokens": 28254, "cost": 0.00060333}
+{"id": 408, "arm": "tr", "gold": "C", "cat": "Physics", "correct": true, "chars": 475, "answer": "C", "raw": "C", "input_tokens": 28393, "cost": 0.0006441300000000001}
+{"id": 408, "arm": "en", "gold": "C", "cat": "Physics", "correct": true, "chars": 470, "answer": "C", "raw": "C", "input_tokens": 28317, "cost": 0.0006264300000000001}
+{"id": 414, "arm": "tr", "gold": "B", "cat": "Chemistry", "correct": true, "chars": 227, "answer": "B", "raw": "B", "input_tokens": 28281, "cost": 0.0006632300000000001}
+{"id": 414, "arm": "en", "gold": "B", "cat": "Chemistry", "correct": true, "chars": 229, "answer": "B", "raw": "B", "input_tokens": 28251, "cost": 0.00063473}
+{"id": 420, "arm": "tr", "gold": "B", "cat": "Chemistry", "correct": true, "chars": 259, "answer": "B", "raw": "B", "input_tokens": 28336, "cost": 0.0006637300000000001}
+{"id": 420, "arm": "en", "gold": "B", "cat": "Chemistry", "correct": true, "chars": 257, "answer": "B", "raw": "B", "input_tokens": 28308, "cost": 0.00068413}
+{"id": 426, "arm": "tr", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 150, "answer": "D", "raw": "D", "input_tokens": 28260, "cost": 0.0006050300000000001}
+{"id": 426, "arm": "en", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 139, "answer": "D", "raw": "D", "input_tokens": 28246, "cost": 0.0006237300000000001}
+{"id": 432, "arm": "tr", "gold": "C", "cat": "Mathematics", "correct": true, "chars": 193, "answer": "C", "raw": "C", "input_tokens": 28296, "cost": 0.0006372300000000001}
+{"id": 432, "arm": "en", "gold": "C", "cat": "Mathematics", "correct": true, "chars": 191, "answer": "C", "raw": "C", "input_tokens": 28276, "cost": 0.00063123}
+{"id": 438, "arm": "tr", "gold": "C", "cat": "Mathematics", "correct": true, "chars": 246, "answer": "C", "raw": "C", "input_tokens": 28332, "cost": 0.0006409300000000001}
+{"id": 438, "arm": "en", "gold": "C", "cat": "Mathematics", "correct": true, "chars": 241, "answer": "C", "raw": "C", "input_tokens": 28315, "cost": 0.0006365300000000001}
+{"id": 444, "arm": "tr", "gold": "E", "cat": "Mathematics", "correct": true, "chars": 191, "answer": "E", "raw": "E", "input_tokens": 28288, "cost": 0.00061363}
+{"id": 444, "arm": "en", "gold": "E", "cat": "Mathematics", "correct": true, "chars": 187, "answer": "E", "raw": "E", "input_tokens": 28270, "cost": 0.00062803}
+{"id": 450, "arm": "tr", "gold": "E", "cat": "History", "correct": true, "chars": 716, "answer": "E", "raw": "E", "input_tokens": 28543, "cost": 0.00080813}
+{"id": 450, "arm": "en", "gold": "E", "cat": "History", "correct": true, "chars": 774, "answer": "E", "raw": "E", "input_tokens": 28458, "cost": 0.00066213}
+{"id": 456, "arm": "tr", "gold": "E", "cat": "History", "correct": true, "chars": 599, "answer": "E", "raw": "E", "input_tokens": 28485, "cost": 0.00061903}
+{"id": 456, "arm": "en", "gold": "E", "cat": "History", "correct": true, "chars": 626, "answer": "E", "raw": "E", "input_tokens": 28369, "cost": 0.00063283}
+{"id": 462, "arm": "tr", "gold": "D", "cat": "History", "correct": true, "chars": 433, "answer": "D", "raw": "D", "input_tokens": 28387, "cost": 0.00064743}
+{"id": 462, "arm": "en", "gold": "D", "cat": "History", "correct": true, "chars": 438, "answer": "D", "raw": "D", "input_tokens": 28296, "cost": 0.00061373}
+{"id": 468, "arm": "tr", "gold": "C", "cat": "History", "correct": true, "chars": 805, "answer": "C", "raw": "C", "input_tokens": 28585, "cost": 0.0006390300000000001}
+{"id": 468, "arm": "en", "gold": "C", "cat": "History", "correct": true, "chars": 823, "answer": "C", "raw": "C", "input_tokens": 28428, "cost": 0.0006816300000000001}
+{"id": 474, "arm": "tr", "gold": "D", "cat": "History", "correct": true, "chars": 354, "answer": "D", "raw": "D", "input_tokens": 28336, "cost": 0.0007642300000000001}
+{"id": 474, "arm": "en", "gold": "D", "cat": "History", "correct": true, "chars": 370, "answer": "D", "raw": "D", "input_tokens": 28285, "cost": 0.00057903}
+{"id": 480, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 431, "answer": "A", "raw": "A", "input_tokens": 28412, "cost": 0.0006934300000000001}
+{"id": 480, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 441, "answer": "A", "raw": "A", "input_tokens": 28358, "cost": 0.00064663}
+{"id": 486, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 574, "answer": "A", "raw": "A", "input_tokens": 28464, "cost": 0.0010983300000000002}
+{"id": 486, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 614, "answer": "A", "raw": "A", "input_tokens": 28359, "cost": 0.00090233}
+{"id": 492, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 668, "answer": "A", "raw": "A", "input_tokens": 28530, "cost": 0.00071003}
+{"id": 492, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 696, "answer": "A", "raw": "A", "input_tokens": 28419, "cost": 0.0006953300000000001}
+{"id": 498, "arm": "tr", "gold": "D", "cat": "Turkish Language and Literature", "correct": true, "chars": 399, "answer": "D", "raw": "D", "input_tokens": 28368, "cost": 0.0008641300000000001}
+{"id": 498, "arm": "en", "gold": "D", "cat": "Turkish Language and Literature", "correct": false, "chars": 363, "answer": "B", "raw": "B", "input_tokens": 28279, "cost": 0.00078633}
+{"id": 504, "arm": "tr", "gold": "E", "cat": "Biology", "correct": true, "chars": 296, "answer": "E", "raw": "E", "input_tokens": 28322, "cost": 0.0006459300000000001}
+{"id": 504, "arm": "en", "gold": "E", "cat": "Biology", "correct": true, "chars": 344, "answer": "E", "raw": "E", "input_tokens": 28280, "cost": 0.0006235300000000001}
+{"id": 510, "arm": "tr", "gold": "A", "cat": "Biology", "correct": true, "chars": 200, "answer": "A", "raw": "A", "input_tokens": 28274, "cost": 0.00107933}
+{"id": 510, "arm": "en", "gold": "A", "cat": "Biology", "correct": true, "chars": 198, "answer": "A", "raw": "A", "input_tokens": 28245, "cost": 0.0009070300000000001}
+{"id": 516, "arm": "tr", "gold": "E", "cat": "Biology", "correct": false, "chars": 203, "answer": "B", "raw": "B", "input_tokens": 28272, "cost": 0.0007784300000000001}
+{"id": 516, "arm": "en", "gold": "E", "cat": "Biology", "correct": false, "chars": 206, "answer": "B", "raw": "**B**", "input_tokens": 28251, "cost": 0.00079773}
+{"id": 522, "arm": "tr", "gold": "C", "cat": "Biology", "correct": false, "chars": 336, "answer": "D", "raw": "D", "input_tokens": 28341, "cost": 0.00059023}
+{"id": 522, "arm": "en", "gold": "C", "cat": "Biology", "correct": true, "chars": 319, "answer": "C", "raw": "C", "input_tokens": 28265, "cost": 0.00076603}
+{"id": 528, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 588, "answer": "E", "raw": "E", "input_tokens": 28458, "cost": 0.0008446300000000001}
+{"id": 528, "arm": "en", "gold": "E", "cat": "Geography", "correct": false, "chars": 558, "answer": "D", "raw": "D", "input_tokens": 28358, "cost": 0.0006991300000000001}
+{"id": 534, "arm": "tr", "gold": "E", "cat": "Geography", "correct": true, "chars": 451, "answer": "E", "raw": "E", "input_tokens": 28392, "cost": 0.0006004300000000001}
+{"id": 534, "arm": "en", "gold": "E", "cat": "Geography", "correct": true, "chars": 453, "answer": "E", "raw": "E", "input_tokens": 28306, "cost": 0.00062073}
+{"id": 540, "arm": "tr", "gold": "A", "cat": "Geography", "correct": true, "chars": 332, "answer": "A", "raw": "A", "input_tokens": 28334, "cost": 0.0006088300000000001}
+{"id": 540, "arm": "en", "gold": "A", "cat": "Geography", "correct": true, "chars": 299, "answer": "A", "raw": "A", "input_tokens": 28250, "cost": 0.0005925300000000001}
+{"id": 552, "arm": "tr", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 486, "answer": "B", "raw": "B", "input_tokens": 28440, "cost": 0.00061003}
+{"id": 552, "arm": "en", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 512, "answer": "B", "raw": "B", "input_tokens": 28372, "cost": 0.00059643}
+{"id": 558, "arm": "tr", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 917, "answer": "B", "raw": "B", "input_tokens": 28652, "cost": 0.0007654300000000001}
+{"id": 558, "arm": "en", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 830, "answer": "B", "raw": "B", "input_tokens": 28471, "cost": 0.00072223}
+{"id": 564, "arm": "tr", "gold": "B", "cat": "Religion and Ethics", "correct": false, "chars": 464, "answer": "A", "raw": "A", "input_tokens": 28432, "cost": 0.0006084300000000001}
+{"id": 564, "arm": "en", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 493, "answer": "B", "raw": "B", "input_tokens": 28351, "cost": 0.00059223}
+{"id": 570, "arm": "tr", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 550, "answer": "B", "raw": "B", "input_tokens": 28479, "cost": 0.0006938300000000001}
+{"id": 570, "arm": "en", "gold": "B", "cat": "Religion and Ethics", "correct": true, "chars": 630, "answer": "B", "raw": "B", "input_tokens": 28402, "cost": 0.0006789300000000001}
+{"id": 576, "arm": "tr", "gold": "C", "cat": "Physics", "correct": true, "chars": 298, "answer": "C", "raw": "C", "input_tokens": 28332, "cost": 0.0007049300000000001}
+{"id": 576, "arm": "en", "gold": "C", "cat": "Physics", "correct": true, "chars": 290, "answer": "C", "raw": "C", "input_tokens": 28278, "cost": 0.00139763}
+{"id": 582, "arm": "tr", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 783, "answer": "D", "raw": "D", "input_tokens": 28504, "cost": 0.0008088300000000001}
+{"id": 582, "arm": "en", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 668, "answer": "D", "raw": "D", "input_tokens": 28396, "cost": 0.00069673}
+{"id": 588, "arm": "tr", "gold": "C", "cat": "Mathematics", "correct": true, "chars": 230, "answer": "C", "raw": "C", "input_tokens": 28328, "cost": 0.0006031300000000001}
+{"id": 588, "arm": "en", "gold": "C", "cat": "Mathematics", "correct": true, "chars": 232, "answer": "C", "raw": "C", "input_tokens": 28323, "cost": 0.00061363}
+{"id": 594, "arm": "tr", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 256, "answer": "B", "raw": "B", "input_tokens": 28344, "cost": 0.00065983}
+{"id": 594, "arm": "en", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 258, "answer": "B", "raw": "B", "input_tokens": 28338, "cost": 0.0006686300000000001}
+{"id": 600, "arm": "tr", "gold": "E", "cat": "Physics", "correct": false, "chars": 223, "answer": "B", "raw": "B", "input_tokens": 28289, "cost": 0.00057983}
+{"id": 600, "arm": "en", "gold": "E", "cat": "Physics", "correct": true, "chars": 251, "answer": "E", "raw": "E", "input_tokens": 28258, "cost": 0.0006046300000000001}
+{"id": 606, "arm": "tr", "gold": "C", "cat": "Physics", "correct": true, "chars": 296, "answer": "C", "raw": "C", "input_tokens": 28317, "cost": 0.0006214300000000001}
+{"id": 606, "arm": "en", "gold": "C", "cat": "Physics", "correct": true, "chars": 300, "answer": "C", "raw": "C", "input_tokens": 28264, "cost": 0.00059533}
+{"id": 612, "arm": "tr", "gold": "A", "cat": "Physics", "correct": true, "chars": 236, "answer": "A", "raw": "A", "input_tokens": 28293, "cost": 0.00058063}
+{"id": 612, "arm": "en", "gold": "A", "cat": "Physics", "correct": true, "chars": 208, "answer": "A", "raw": "A", "input_tokens": 28251, "cost": 0.00057223}
+{"id": 618, "arm": "tr", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 299, "answer": "D", "raw": "D", "input_tokens": 28355, "cost": 0.0007245300000000001}
+{"id": 618, "arm": "en", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 310, "answer": "D", "raw": "D", "input_tokens": 28335, "cost": 0.00066153}
+{"id": 624, "arm": "tr", "gold": "D", "cat": "Chemistry", "correct": false, "chars": 183, "answer": "C", "raw": "Bu soruda seçenekler birbirinden ayırt edilemiyor; her şık yalnızca \"C H\" olarak görünüyor, indisler kayıp. Hesap ise şöyle: CH₂ birimi 14 g/mol, 70 / 14 = 5, dolayısıyla molekül formülü **C₅H₁₀**. Se", "input_tokens": 28272, "cost": 0.00075243}
+{"id": 624, "arm": "en", "gold": "D", "cat": "Chemistry", "correct": false, "chars": 200, "answer": "A", "raw": "A", "input_tokens": 28283, "cost": 0.0006501300000000001}
+{"id": 630, "arm": "tr", "gold": "B", "cat": "Chemistry", "correct": true, "chars": 273, "answer": "B", "raw": "B", "input_tokens": 28301, "cost": 0.0006252300000000001}
+{"id": 630, "arm": "en", "gold": "B", "cat": "Chemistry", "correct": true, "chars": 217, "answer": "B", "raw": "B", "input_tokens": 28261, "cost": 0.00061523}
+{"id": 636, "arm": "tr", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 155, "answer": "B", "raw": "B", "input_tokens": 28266, "cost": 0.00062173}
+{"id": 636, "arm": "en", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 149, "answer": "B", "raw": "B", "input_tokens": 28252, "cost": 0.00062443}
+{"id": 642, "arm": "tr", "gold": "E", "cat": "Mathematics", "correct": true, "chars": 200, "answer": "E", "raw": "E", "input_tokens": 28307, "cost": 0.0006089300000000001}
+{"id": 642, "arm": "en", "gold": "E", "cat": "Mathematics", "correct": true, "chars": 216, "answer": "E", "raw": "E", "input_tokens": 28289, "cost": 0.00060683}
+{"id": 648, "arm": "tr", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 183, "answer": "B", "raw": "**B**", "input_tokens": 28280, "cost": 0.00082303}
+{"id": 648, "arm": "en", "gold": "B", "cat": "Mathematics", "correct": true, "chars": 188, "answer": "B", "raw": "B", "input_tokens": 28273, "cost": 0.0006561300000000001}
+{"id": 654, "arm": "tr", "gold": "E", "cat": "History", "correct": true, "chars": 439, "answer": "E", "raw": "E", "input_tokens": 28390, "cost": 0.0006425300000000001}
+{"id": 654, "arm": "en", "gold": "E", "cat": "History", "correct": true, "chars": 473, "answer": "E", "raw": "E", "input_tokens": 28308, "cost": 0.00061713}
+{"id": 660, "arm": "tr", "gold": "D", "cat": "History", "correct": false, "chars": 175, "answer": "B", "raw": "B", "input_tokens": 28261, "cost": 0.00057423}
+{"id": 660, "arm": "en", "gold": "D", "cat": "History", "correct": true, "chars": 165, "answer": "D", "raw": "D", "input_tokens": 28237, "cost": 0.0006199300000000001}
+{"id": 666, "arm": "tr", "gold": "E", "cat": "History", "correct": true, "chars": 226, "answer": "E", "raw": "E", "input_tokens": 28292, "cost": 0.00061293}
+{"id": 666, "arm": "en", "gold": "E", "cat": "History", "correct": true, "chars": 238, "answer": "E", "raw": "E", "input_tokens": 28250, "cost": 0.00059453}
+{"id": 672, "arm": "tr", "gold": "B", "cat": "History", "correct": true, "chars": 150, "answer": "B", "raw": "B", "input_tokens": 28254, "cost": 0.0005963300000000001}
+{"id": 672, "arm": "en", "gold": "B", "cat": "History", "correct": true, "chars": 164, "answer": "B", "raw": "B", "input_tokens": 28233, "cost": 0.0005921300000000001}
+{"id": 678, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 439, "answer": "A", "raw": "A", "input_tokens": 28427, "cost": 0.00106793}
+{"id": 678, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": false, "chars": 403, "answer": "E", "raw": "E", "input_tokens": 28350, "cost": 0.00149503}
+{"id": 684, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 467, "answer": "A", "raw": "A", "input_tokens": 28431, "cost": 0.00126073}
+{"id": 684, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 461, "answer": "A", "raw": "A", "input_tokens": 28356, "cost": 0.00068973}
+{"id": 690, "arm": "tr", "gold": "D", "cat": "Turkish Language and Literature", "correct": false, "chars": 297, "answer": "E", "raw": "E", "input_tokens": 28323, "cost": 0.0005866300000000001}
+{"id": 690, "arm": "en", "gold": "D", "cat": "Turkish Language and Literature", "correct": true, "chars": 282, "answer": "D", "raw": "D", "input_tokens": 28263, "cost": 0.00057463}
+{"id": 696, "arm": "tr", "gold": "C", "cat": "Turkish Language and Literature", "correct": true, "chars": 799, "answer": "C", "raw": "C", "input_tokens": 28565, "cost": 0.0007885300000000001}
+{"id": 696, "arm": "en", "gold": "C", "cat": "Turkish Language and Literature", "correct": true, "chars": 753, "answer": "C", "raw": "C", "input_tokens": 28397, "cost": 0.0008994300000000001}
+{"id": 702, "arm": "tr", "gold": "C", "cat": "Biology", "correct": true, "chars": 208, "answer": "C", "raw": "C", "input_tokens": 28275, "cost": 0.00061653}
+{"id": 702, "arm": "en", "gold": "C", "cat": "Biology", "correct": true, "chars": 209, "answer": "C", "raw": "C", "input_tokens": 28248, "cost": 0.0005866300000000001}
+{"id": 708, "arm": "tr", "gold": "C", "cat": "Biology", "correct": true, "chars": 285, "answer": "C", "raw": "C", "input_tokens": 28314, "cost": 0.00058483}
+{"id": 708, "arm": "en", "gold": "C", "cat": "Biology", "correct": true, "chars": 243, "answer": "C", "raw": "C", "input_tokens": 28261, "cost": 0.00057423}
+{"id": 714, "arm": "tr", "gold": "D", "cat": "Biology", "correct": true, "chars": 210, "answer": "D", "raw": "D", "input_tokens": 28278, "cost": 0.00060213}
+{"id": 714, "arm": "en", "gold": "D", "cat": "Biology", "correct": true, "chars": 214, "answer": "D", "raw": "D", "input_tokens": 28253, "cost": 0.0005806300000000001}
+{"id": 720, "arm": "tr", "gold": "C", "cat": "Biology", "correct": true, "chars": 214, "answer": "C", "raw": "C", "input_tokens": 28281, "cost": 0.0006557300000000001}
+{"id": 720, "arm": "en", "gold": "C", "cat": "Biology", "correct": true, "chars": 225, "answer": "C", "raw": "C", "input_tokens": 28248, "cost": 0.00065463}
+{"id": 726, "arm": "tr", "gold": "D", "cat": "Geography", "correct": true, "chars": 275, "answer": "D", "raw": "D", "input_tokens": 28314, "cost": 0.00067033}
+{"id": 726, "arm": "en", "gold": "D", "cat": "Geography", "correct": false, "chars": 203, "answer": "A", "raw": "A", "input_tokens": 28250, "cost": 0.0006215300000000001}
+{"id": 732, "arm": "tr", "gold": "D", "cat": "Geography", "correct": true, "chars": 632, "answer": "D", "raw": "D", "input_tokens": 28517, "cost": 0.00069943}
+{"id": 732, "arm": "en", "gold": "D", "cat": "Geography", "correct": true, "chars": 640, "answer": "D", "raw": "D", "input_tokens": 28389, "cost": 0.00064683}
+{"id": 738, "arm": "tr", "gold": "C", "cat": "Geography", "correct": true, "chars": 499, "answer": "C", "raw": "C", "input_tokens": 28417, "cost": 0.0006589300000000001}
+{"id": 738, "arm": "en", "gold": "C", "cat": "Geography", "correct": true, "chars": 423, "answer": "C", "raw": "C", "input_tokens": 28310, "cost": 0.00065803}
+{"id": 744, "arm": "tr", "gold": "B", "cat": "Geography", "correct": true, "chars": 178, "answer": "B", "raw": "B", "input_tokens": 28264, "cost": 0.00057483}
+{"id": 744, "arm": "en", "gold": "B", "cat": "Geography", "correct": false, "chars": 173, "answer": "C", "raw": "C", "input_tokens": 28225, "cost": 0.00056703}
+{"id": 750, "arm": "tr", "gold": "B", "cat": "Religion and Ethics", "correct": false, "chars": 679, "answer": "E", "raw": "E", "input_tokens": 28519, "cost": 0.00062583}
+{"id": 750, "arm": "en", "gold": "B", "cat": "Religion and Ethics", "correct": false, "chars": 711, "answer": "A", "raw": "A", "input_tokens": 28407, "cost": 0.0006034300000000001}
+{"id": 756, "arm": "tr", "gold": "C", "cat": "Religion and Ethics", "correct": true, "chars": 569, "answer": "C", "raw": "C", "input_tokens": 28483, "cost": 0.00061863}
+{"id": 756, "arm": "en", "gold": "C", "cat": "Religion and Ethics", "correct": true, "chars": 576, "answer": "C", "raw": "C", "input_tokens": 28385, "cost": 0.00059903}
+{"id": 762, "arm": "tr", "gold": "D", "cat": "Religion and Ethics", "correct": true, "chars": 1228, "answer": "D", "raw": "D", "input_tokens": 28771, "cost": 0.00069523}
+{"id": 762, "arm": "en", "gold": "D", "cat": "Religion and Ethics", "correct": false, "chars": 1201, "answer": "E", "raw": "E", "input_tokens": 28571, "cost": 0.00063623}
+{"id": 768, "arm": "tr", "gold": "D", "cat": "Religion and Ethics", "correct": true, "chars": 1795, "answer": "D", "raw": "D", "input_tokens": 29102, "cost": 0.0007919300000000002}
+{"id": 768, "arm": "en", "gold": "D", "cat": "Religion and Ethics", "correct": true, "chars": 2049, "answer": "D", "raw": "D", "input_tokens": 28913, "cost": 0.00073863}
+{"id": 774, "arm": "tr", "gold": "E", "cat": "Biology", "correct": true, "chars": 295, "answer": "E", "raw": "E", "input_tokens": 28317, "cost": 0.0005854300000000001}
+{"id": 774, "arm": "en", "gold": "E", "cat": "Biology", "correct": true, "chars": 259, "answer": "E", "raw": "E", "input_tokens": 28250, "cost": 0.00059953}
+{"id": 780, "arm": "tr", "gold": "A", "cat": "Chemistry", "correct": false, "chars": 368, "answer": "C", "raw": "C", "input_tokens": 28366, "cost": 0.0006457300000000001}
+{"id": 780, "arm": "en", "gold": "A", "cat": "Chemistry", "correct": false, "chars": 335, "answer": "C", "raw": "C", "input_tokens": 28301, "cost": 0.0006142300000000001}
+{"id": 786, "arm": "tr", "gold": "D", "cat": "Physics", "correct": true, "chars": 369, "answer": "D", "raw": "D", "input_tokens": 28359, "cost": 0.0007073300000000002}
+{"id": 786, "arm": "en", "gold": "D", "cat": "Physics", "correct": true, "chars": 414, "answer": "D", "raw": "D", "input_tokens": 28312, "cost": 0.0006574300000000001}
+{"id": 792, "arm": "tr", "gold": "D", "cat": "Physics", "correct": true, "chars": 263, "answer": "D", "raw": "D", "input_tokens": 28312, "cost": 0.0006149300000000001}
+{"id": 792, "arm": "en", "gold": "D", "cat": "Physics", "correct": true, "chars": 242, "answer": "D", "raw": "D", "input_tokens": 28267, "cost": 0.0006069300000000001}
+{"id": 798, "arm": "tr", "gold": "B", "cat": "Physics", "correct": true, "chars": 224, "answer": "B", "raw": "B", "input_tokens": 28293, "cost": 0.00062013}
+{"id": 798, "arm": "en", "gold": "B", "cat": "Physics", "correct": true, "chars": 214, "answer": "B", "raw": "B", "input_tokens": 28262, "cost": 0.00061243}
+{"id": 804, "arm": "tr", "gold": "E", "cat": "Physics", "correct": true, "chars": 285, "answer": "E", "raw": "E", "input_tokens": 28322, "cost": 0.00058643}
+{"id": 804, "arm": "en", "gold": "E", "cat": "Physics", "correct": true, "chars": 294, "answer": "E", "raw": "E", "input_tokens": 28266, "cost": 0.0007137300000000001}
+{"id": 810, "arm": "tr", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 206, "answer": "D", "raw": "D", "input_tokens": 28271, "cost": 0.0005762300000000001}
+{"id": 810, "arm": "en", "gold": "D", "cat": "Chemistry", "correct": true, "chars": 249, "answer": "D", "raw": "D", "input_tokens": 28259, "cost": 0.00057383}
+{"id": 816, "arm": "tr", "gold": "E", "cat": "Chemistry", "correct": true, "chars": 249, "answer": "E", "raw": "E", "input_tokens": 28319, "cost": 0.00065583}
+{"id": 816, "arm": "en", "gold": "E", "cat": "Chemistry", "correct": false, "chars": 246, "answer": "B", "raw": "B", "input_tokens": 28278, "cost": 0.00091413}
+{"id": 822, "arm": "tr", "gold": "A", "cat": "Chemistry", "correct": true, "chars": 559, "answer": "A", "raw": "A", "input_tokens": 28390, "cost": 0.0008460300000000001}
+{"id": 822, "arm": "en", "gold": "A", "cat": "Chemistry", "correct": true, "chars": 406, "answer": "A", "raw": "A", "input_tokens": 28301, "cost": 0.00070823}
+{"id": 828, "arm": "tr", "gold": "C", "cat": "Chemistry", "correct": true, "chars": 1532, "answer": "C", "raw": "C", "input_tokens": 28926, "cost": 0.0007697299999999999}
+{"id": 828, "arm": "en", "gold": "C", "cat": "Chemistry", "correct": true, "chars": 1417, "answer": "C", "raw": "C", "input_tokens": 28573, "cost": 0.0006556300000000001}
+{"id": 834, "arm": "tr", "gold": "A", "cat": "Mathematics", "correct": true, "chars": 124, "answer": "A", "raw": "A", "input_tokens": 28241, "cost": 0.0006042300000000001}
+{"id": 834, "arm": "en", "gold": "A", "cat": "Mathematics", "correct": true, "chars": 119, "answer": "A", "raw": "A", "input_tokens": 28223, "cost": 0.00061163}
+{"id": 840, "arm": "tr", "gold": "A", "cat": "Mathematics", "correct": true, "chars": 141, "answer": "A", "raw": "A", "input_tokens": 28248, "cost": 0.0006606300000000002}
+{"id": 840, "arm": "en", "gold": "A", "cat": "Mathematics", "correct": true, "chars": 152, "answer": "A", "raw": "A", "input_tokens": 28235, "cost": 0.0006245300000000001}
+{"id": 846, "arm": "tr", "gold": "E", "cat": "Mathematics", "correct": false, "chars": 170, "answer": "C", "raw": "C", "input_tokens": 28265, "cost": 0.0006295300000000001}
+{"id": 846, "arm": "en", "gold": "E", "cat": "Mathematics", "correct": false, "chars": 143, "answer": "C", "raw": "C", "input_tokens": 28227, "cost": 0.00066193}
+{"id": 852, "arm": "tr", "gold": "D", "cat": "History", "correct": true, "chars": 704, "answer": "D", "raw": "D", "input_tokens": 28522, "cost": 0.0006264300000000001}
+{"id": 852, "arm": "en", "gold": "D", "cat": "History", "correct": true, "chars": 706, "answer": "D", "raw": "D", "input_tokens": 28377, "cost": 0.00059743}
+{"id": 858, "arm": "tr", "gold": "E", "cat": "History", "correct": true, "chars": 489, "answer": "E", "raw": "E", "input_tokens": 28416, "cost": 0.0007122300000000001}
+{"id": 858, "arm": "en", "gold": "E", "cat": "History", "correct": false, "chars": 466, "answer": "B", "raw": "B", "input_tokens": 28329, "cost": 0.00103833}
+{"id": 864, "arm": "tr", "gold": "D", "cat": "History", "correct": true, "chars": 442, "answer": "D", "raw": "D", "input_tokens": 28398, "cost": 0.00088013}
+{"id": 864, "arm": "en", "gold": "D", "cat": "History", "correct": true, "chars": 430, "answer": "D", "raw": "D", "input_tokens": 28316, "cost": 0.0007577300000000001}
+{"id": 870, "arm": "tr", "gold": "E", "cat": "History", "correct": true, "chars": 512, "answer": "E", "raw": "E", "input_tokens": 28422, "cost": 0.0006509300000000001}
+{"id": 870, "arm": "en", "gold": "E", "cat": "History", "correct": true, "chars": 589, "answer": "E", "raw": "E", "input_tokens": 28353, "cost": 0.00074313}
+{"id": 882, "arm": "tr", "gold": "B", "cat": "Turkish Language and Literature", "correct": true, "chars": 408, "answer": "B", "raw": "B", "input_tokens": 28390, "cost": 0.0008220300000000001}
+{"id": 882, "arm": "en", "gold": "B", "cat": "Turkish Language and Literature", "correct": true, "chars": 420, "answer": "B", "raw": "**B**", "input_tokens": 28312, "cost": 0.0007489300000000001}
+{"id": 888, "arm": "tr", "gold": "C", "cat": "Turkish Language and Literature", "correct": false, "chars": 1014, "answer": "E", "raw": "E", "input_tokens": 28688, "cost": 0.00065963}
+{"id": 888, "arm": "en", "gold": "C", "cat": "Turkish Language and Literature", "correct": true, "chars": 1097, "answer": "C", "raw": "C", "input_tokens": 28505, "cost": 0.0006545300000000001}
+{"id": 894, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": true, "chars": 326, "answer": "A", "raw": "**A**", "input_tokens": 28344, "cost": 0.00105683}
+{"id": 894, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": false, "chars": 362, "answer": "C", "raw": "C", "input_tokens": 28283, "cost": 0.0007696300000000001}
+{"id": 276, "arm": "tr", "gold": "C", "cat": "Geography", "correct": true, "chars": 315, "answer": "C", "raw": "C", "input_tokens": 28335, "cost": 0.0006035300000000001}
+{"id": 276, "arm": "en", "gold": "C", "cat": "Geography", "correct": true, "chars": 322, "answer": "C", "raw": "C", "input_tokens": 28285, "cost": 0.00057903}
+{"id": 546, "arm": "tr", "gold": "C", "cat": "Geography", "correct": true, "chars": 720, "answer": "C", "raw": "C", "input_tokens": 28529, "cost": 0.0006813300000000001}
+{"id": 546, "arm": "en", "gold": "C", "cat": "Geography", "correct": true, "chars": 695, "answer": "C", "raw": "C", "input_tokens": 28369, "cost": 0.0005958300000000001}
+{"id": 876, "arm": "tr", "gold": "A", "cat": "Turkish Language and Literature", "correct": false, "chars": 474, "answer": "E", "raw": "E", "input_tokens": 28413, "cost": 0.0006046300000000001}
+{"id": 876, "arm": "en", "gold": "A", "cat": "Turkish Language and Literature", "correct": false, "chars": 479, "answer": "E", "raw": "E", "input_tokens": 28322, "cost": 0.00058643}
